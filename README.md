@@ -71,4 +71,4 @@ I am a backend-focused developer with experience in building server-side applica
 * Backend Development
 * REST API Design
 * Database Modeling
-* Clean Architecture & Best Practices
+* Onion Architecture & Best Practices
